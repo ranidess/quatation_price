@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Development Quotation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #4a90e2;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #4a90e2;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .section h2 {
+            color: #4a90e2;
+            border-left: 4px solid #4a90e2;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .section h3 {
+            color: #333;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        .package {
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 20px 0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .package:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .package.basic {
+            border-color: #95a5a6;
+        }
+        .package.standard {
+            border-color: #3498db;
+            border-width: 3px;
+        }
+        .package.premium {
+            border-color: #f39c12;
+        }
+        .package.enterprise {
+            border-color: #9b59b6;
+        }
+        .package-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .package-title {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .package-price {
+            font-size: 1.8em;
+            color: #4a90e2;
+            font-weight: bold;
+        }
+        .package-subtitle {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        .features {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .best-for {
+            margin-top: 15px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+        .best-for strong {
+            color: #4a90e2;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        table th {
+            background: #4a90e2;
+            color: white;
+        }
+        table tr:hover {
+            background: #f5f5f5;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            text-align: center;
+            color: #666;
+        }
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            background: #4a90e2;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+        .badge.popular {
+            background: #27ae60;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Website Development Quotation</h1>
+            <p><strong>Project:</strong> Static Website Development</p>
+            <p><strong>Date:</strong> [Current Date]</p>
+            <p><strong>Prepared for:</strong> [Client Name]</p>
+            <p><strong>Prepared by:</strong> [Your Name/Company]</p>
+        </div>
+
+        <div class="section">
+            <h2>Project Overview</h2>
+            <p>This quotation outlines the development of a modern, mobile-responsive static website similar to your instructor website, including all essential sections and features.</p>
+            
+            <h3>Included Features:</h3>
+            <ul class="features">
+                <li>Fully responsive design (mobile, tablet, desktop)</li>
+                <li>Modern, professional UI/UX design</li>
+                <li>How It Works section</li>
+                <li>Services & Details section</li>
+                <li>Contact section with form</li>
+                <li>About section</li>
+                <li>Fast loading and SEO optimized</li>
+                <li>Cross-browser compatibility</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Package Options</h2>
+
+            <div class="package basic">
+                <div class="package-header">
+                    <div>
+                        <span class="package-title">🥉 BASIC PACKAGE</span>
+                    </div>
+                    <div class="package-price">₹15,000 / $180</div>
+                </div>
+                <div class="package-subtitle">Perfect for getting started</div>
+                
+                <h3>Includes:</h3>
+                <ul class="features">
+                    <li>Up to 5 pages (Home, About, Services, How It Works, Contact)</li>
+                    <li>Responsive design (mobile, tablet, desktop)</li>
+                    <li>Basic contact form</li>
+                    <li>Basic image gallery (to display/showcase images)</li>
+                    <li>Social media integration</li>
+                    <li>Basic SEO optimization</li>
+                    <li>1 round of revisions</li>
+                    <li>2 weeks delivery time</li>
+                </ul>
+                <div class="best-for">
+                    <strong>Best for:</strong> Small businesses, personal portfolios, simple service pages
+                </div>
+            </div>
+
+            <div class="package standard">
+                <div class="package-header">
+                    <div>
+                        <span class="package-title">🥈 STANDARD PACKAGE</span>
+                        <span class="badge popular">MOST POPULAR</span>
+                    </div>
+                    <div class="package-price">₹25,000 / $300</div>
+                </div>
+                <div class="package-subtitle">Most Popular - Best Value</div>
+                
+                <h3>Includes everything in Basic, plus:</h3>
+                <ul class="features">
+                    <li>Up to 8 pages with custom layouts</li>
+                    <li>Advanced contact form with validation</li>
+                    <li>Advanced image gallery/slider (with lightbox and animations)</li>
+                    <li>Testimonials section</li>
+                    <li>FAQ section</li>
+                    <li>Google Maps integration</li>
+                    <li>Advanced SEO optimization</li>
+                    <li>Social media sharing buttons</li>
+                    <li>2 rounds of revisions</li>
+                    <li>3 weeks delivery time</li>
+                    <li>1 month free support</li>
+                </ul>
+                <div class="best-for">
+                    <strong>Best for:</strong> Growing businesses, service providers, professional portfolios
+                </div>
+            </div>
+
+            <div class="package premium">
+                <div class="package-header">
+                    <div>
+                        <span class="package-title">🥇 PREMIUM PACKAGE</span>
+                    </div>
+                    <div class="package-price">₹40,000 / $480</div>
+                </div>
+                <div class="package-subtitle">Complete Professional Solution</div>
+                
+                <h3>Includes everything in Standard, plus:</h3>
+                <ul class="features">
+                    <li>Unlimited pages</li>
+                    <li>Custom animations and interactions</li>
+                    <li>Advanced image optimization</li>
+                    <li>Blog section (optional)</li>
+                    <li>Multi-language support (optional)</li>
+                    <li>Advanced analytics integration</li>
+                    <li>Performance optimization</li>
+                    <li>SSL certificate setup</li>
+                    <li>3 rounds of revisions</li>
+                    <li>4 weeks delivery time</li>
+                    <li>3 months free support</li>
+                    <li>Training session on content management</li>
+                </ul>
+                <div class="best-for">
+                    <strong>Best for:</strong> Established businesses, agencies, comprehensive service providers
+                </div>
+            </div>
+
+            <div class="package enterprise">
+                <div class="package-header">
+                    <div>
+                        <span class="package-title">💎 ENTERPRISE PACKAGE</span>
+                    </div>
+                    <div class="package-price">₹60,000 / $720</div>
+                </div>
+                <div class="package-subtitle">Fully Custom & Premium</div>
+                
+                <h3>Includes everything in Premium, plus:</h3>
+                <ul class="features">
+                    <li>Fully custom design from scratch</li>
+                    <li>Advanced custom features</li>
+                    <li>E-commerce integration (if needed)</li>
+                    <li>Payment gateway integration (if needed)</li>
+                    <li>Custom admin panel</li>
+                    <li>Advanced security features</li>
+                    <li>Priority support</li>
+                    <li>Unlimited revisions</li>
+                    <li>6 weeks delivery time</li>
+                    <li>6 months free support</li>
+                    <li>Dedicated project manager</li>
+                </ul>
+                <div class="best-for">
+                    <strong>Best for:</strong> Large businesses, complex requirements, enterprise solutions
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Additional Services (Add-ons)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Additional page</td>
+                        <td>₹2,000 / $25 per page</td>
+                    </tr>
+                    <tr>
+                        <td>Custom logo design</td>
+                        <td>₹5,000 / $60</td>
+                    </tr>
+                    <tr>
+                        <td>Content writing (per page)</td>
+                        <td>₹3,000 / $35</td>
+                    </tr>
+                    <tr>
+                        <td>Professional photography</td>
+                        <td>₹8,000 / $95</td>
+                    </tr>
+                    <tr>
+                        <td>Video integration</td>
+                        <td>₹4,000 / $50</td>
+                    </tr>
+                    <tr>
+                        <td>Advanced animations</td>
+                        <td>₹6,000 / $70</td>
+                    </tr>
+                    <tr>
+                        <td>E-commerce functionality</td>
+                        <td>₹15,000 / $180</td>
+                    </tr>
+                    <tr>
+                        <td>Maintenance (monthly)</td>
+                        <td>₹3,000 / $35 per month</td>
+                    </tr>
+                    <tr>
+                        <td>Hosting setup & configuration</td>
+                        <td>₹2,000 / $25</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Payment Terms</h2>
+            <ul class="features">
+                <li><strong>50%</strong> advance payment to start the project</li>
+                <li><strong>50%</strong> upon completion and before final delivery</li>
+                <li>All payments are non-refundable after work begins</li>
+                <li>Additional revisions beyond package limit: ₹1,500 / $18 per revision</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Timeline</h2>
+            <ul class="features">
+                <li><strong>Basic Package:</strong> 2 weeks</li>
+                <li><strong>Standard Package:</strong> 3 weeks</li>
+                <li><strong>Premium Package:</strong> 4 weeks</li>
+                <li><strong>Enterprise Package:</strong> 6 weeks</li>
+            </ul>
+            <p><em>Timeline starts after receiving all content and advance payment</em></p>
+        </div>
+
+        <div class="section">
+            <h2>What You Need to Provide</h2>
+            <ul class="features">
+                <li>Content (text, images, company information)</li>
+                <li>Brand colors and logo (if available)</li>
+                <li>Reference websites (if any)</li>
+                <li>Preferred hosting details (if any)</li>
+                <li>Any specific requirements or features</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Support & Maintenance</h2>
+            <ul class="features">
+                <li><strong>Basic/Standard:</strong> Email support for 1 month</li>
+                <li><strong>Premium:</strong> Email + phone support for 3 months</li>
+                <li><strong>Enterprise:</strong> Priority support for 6 months</li>
+            </ul>
+            <p><em>Extended support available at additional cost</em></p>
+        </div>
+
+        <div class="section">
+            <h2>Terms & Conditions</h2>
+            <ol style="padding-left: 20px;">
+                <li>All prices are in INR (₹) or USD ($) as specified</li>
+                <li>Prices are valid for 30 days from quotation date</li>
+                <li>Client approval required at each milestone</li>
+                <li>Additional features not included in package will be charged separately</li>
+                <li>Domain and hosting costs are separate (can be arranged)</li>
+                <li>Source code will be provided upon final payment</li>
+                <li>Client retains full ownership of the website</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>Next Steps</h2>
+            <ol style="padding-left: 20px;">
+                <li>Review and select your preferred package</li>
+                <li>Confirm your selection and provide project details</li>
+                <li>Make advance payment (50%)</li>
+                <li>Provide all required content and materials</li>
+                <li>Project kickoff meeting</li>
+                <li>Development begins!</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p><strong>Email:</strong> [Your Email]</p>
+            <p><strong>Phone:</strong> [Your Phone]</p>
+            <p><strong>Website:</strong> [Your Website]</p>
+        </div>
+
+        <div class="highlight">
+            <strong>Note:</strong> This quotation is valid for 30 days. Prices may vary based on specific requirements and complexity.
+        </div>
+
+        <div class="footer">
+            <p><em>Thank you for considering our services. We look forward to working with you!</em></p>
+        </div>
+    </div>
+</body>
+</html>
+
